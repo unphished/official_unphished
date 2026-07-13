@@ -1,0 +1,49 @@
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+venv/
+.venv/
+env/
+Lib/
+Scripts/
+Include/
+pyvenv.cfg
+
+# Flask runtime data
+flask_session/
+instance/
+uploads/
+email/
+reports/
+cuckoo/report_*.html
+cuckoo/report_*.json
+
+# Databases
+*.db
+*.sqlite
+*.sqlite3
+
+# Generated archives and reports
+email.zip
+reports*.zip
+*.pdf
+
+# IDE and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
