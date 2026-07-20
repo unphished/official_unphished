@@ -4,7 +4,7 @@
 
 ## What it does
 
-**Unphished** monitors emails received by a configured mailbox and evaluates them for signs of phishing.
+**Unphished** monitors emails received by a configured outlook mailbox and evaluates them for signs of phishing.
 
 - **Clean email** → forwarded to the original recipient as normal
 - **Phishing detected** → recipient is notified with an auto-generated report, and the sender's domain is blocked from future contact
